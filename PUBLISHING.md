@@ -46,11 +46,11 @@ $sha256 = (Get-FileHash $package -Algorithm SHA256).Hash.ToLowerInvariant()
 $sha256
 ```
 
-Create a GitHub release tagged `v0.1.0` in `DeusSixik/openidea-material-theme` and attach `H:\OpenIDEA_PLUGINS\deussixik.material-theme-0.1.0.oiplugin`. Its SHA-256 is `9aec56a6d9f2f09244aa019ebecfc355831bd8b678077adf6b12ac44da03b48f`.
+Create a GitHub release tagged `0.1.0` in `DeusSixik/openidea-material-theme` and attach `dist/deussixik.material-theme-0.1.0.oiplugin`. Its SHA-256 is `9aec56a6d9f2f09244aa019ebecfc355831bd8b678077adf6b12ac44da03b48f`.
 
 ## Submit to the community registry
 
-Open a pull request in [l0ng-ai/openidea-plugins](https://github.com/l0ng-ai/openidea-plugins). For the first publication, add both files below. The registry records with this public key and the signed package digest are prepared in `H:\OpenIDEA_PLUGINS\registry-submission`. The package URL becomes live after you create the GitHub release and upload the archive.
+Open a pull request in [l0ng-ai/openidea-plugins](https://github.com/l0ng-ai/openidea-plugins). For the first publication, add both registry records below with the public key and digest for this release. The package URL becomes live after you create the GitHub release and upload the archive.
 
 `publishers/deussixik.toml`
 
@@ -68,7 +68,7 @@ repository = "https://github.com/DeusSixik/openidea-material-theme"
 
 [[versions]]
 version = "0.1.0"
-package = "https://github.com/DeusSixik/openidea-material-theme/releases/download/v0.1.0/deussixik.material-theme-0.1.0.oiplugin"
+package = "https://github.com/DeusSixik/openidea-material-theme/releases/download/0.1.0/deussixik.material-theme-0.1.0.oiplugin"
 sha256 = "9aec56a6d9f2f09244aa019ebecfc355831bd8b678077adf6b12ac44da03b48f"
 ```
 
