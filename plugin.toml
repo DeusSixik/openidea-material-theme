@@ -1,4 +1,4 @@
-id = "openidea.material-theme"
+id = "deussixik.material-theme"
 name = "Material Theme for OpenIDEA"
 version = "0.1.0"
 description = "Material color themes and editor schemes ported for OpenIDEA. Original theme by Elior Mallowigi Boukhobza."
@@ -7,7 +7,8 @@ homepage = "https://github.com/DeusSixik/openidea-material-theme"
 license = "MIT"
 categories = ["themes"]
 change-notes = "0.1.0 — initial OpenIDEA theme and editor-scheme port."
-engines.openidea = "^1.0"
+icon = "logo.svg"
+engines.openidea = "^1.2"
 
 [[contributes.themes]]
 path = "themes/material-oceanic.theme.json"

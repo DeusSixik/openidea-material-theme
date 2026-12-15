@@ -1,0 +1,13 @@
+# Generated plugin packages and local release output
+*.oiplugin
+dist/
+
+# Publisher signing material
+*.key
+*.pem
+*.private
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini

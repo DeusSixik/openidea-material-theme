@@ -1,10 +1,10 @@
 # Material Theme for OpenIDEA
 
-An unofficial, data-only port of the color themes and editor schemes from Material Theme UI Lite for OpenIDEA.
+An unofficial, data-only port of color themes and editor schemes from [Material Theme UI Lite](https://github.com/AtomMaterialUI/material-theme-ui-lite) for OpenIDEA.
 
 ## Included themes
 
-The plugin ships ten core Material Theme variants plus the Night Owl theme from Material Theme UI Lite:
+The package contains the ten core Material palettes and Night Owl.
 
 - Material Oceanic
 - Material Darker
@@ -18,22 +18,37 @@ The plugin ships ten core Material Theme variants plus the Night Owl theme from 
 - Material Space
 - Night Owl
 
-Each theme includes both a UI palette and an editor color scheme. The plugin requires no WebAssembly code, capabilities, or permissions.
+Each theme includes an OpenIDEA UI palette and an editor color scheme. The port preserves the source gutter colors and uses readable annotation colors. Some low-contrast text values were adjusted to suit OpenIDEA.
 
-## Installation
+## Requirements
 
-Install the `material-theme` folder via **Settings › Plugins › Install Plugin from Disk…**, or the `material-theme-0.1.0.oiplugin` package via **Install Plugin from Package File…**.
+OpenIDEA with plugin API `^1.2` and the `openidea-plugin` command line tool for validation and packaging. The package is data-only and declares theme contributions.
 
-For local development, place the folder in your project's `.openidea/plugins/` directory and reload the plugin after each change.
+## Install
 
-## Scope of the port
+Once the registry pull request is merged, find **Material Theme for OpenIDEA** under **Settings › Plugins › Available**.
 
-Palettes have been mapped to the tokens supported by OpenIDEA. Low-contrast text values were adjusted slightly for readability. Unmapped values are inherited from OpenIDEA's base light or dark theme.
+For local testing, choose **Settings › Plugins › Install Plugin from Disk…** and select this folder, or build the `.oiplugin` package as described in [PUBLISHING.md](PUBLISHING.md).
 
-Not included: the visual features of the full JetBrains plugin, custom UI settings, wallpapers, and Material Icons. Material icons are distributed separately from this pack.
+## Validate and package
+
+Run these commands from the repository root.
+
+```powershell
+New-Item -ItemType Directory -Force dist | Out-Null
+openidea-plugin check .
+openidea-plugin pack . --out dist/deussixik.material-theme-0.1.0.oiplugin
+openidea-plugin check dist/deussixik.material-theme-0.1.0.oiplugin
+```
+
+See [PUBLISHING.md](PUBLISHING.md) for signing a release and submitting it to the community registry.
+
+## Scope
+
+This port focuses on OpenIDEA theme palettes and editor color schemes mapped to supported tokens. The complete JetBrains plugin feature set also covers custom interface settings, layout changes, project decorations, and wallpapers. Material Icons are distributed as a separate plugin.
 
 ## Credits and license
 
-The original themes and schemes come from [Material Theme UI Lite](https://github.com/AtomMaterialUI/material-theme-ui-lite) by Elior “Mallowigi” Boukhobza. Sources were taken at commit `1774038` (26 March 2026). The original MIT License is preserved in the `LICENSE` file.
+The original themes and schemes are from Material Theme UI Lite by Elior “Mallowigi” Boukhobza. Source files were taken from commit `1774038` dated 26 March 2026. The original MIT license is included in [LICENSE](LICENSE).
 
-This port is not an official AtomMaterial or OpenIDEA product.
+This repository is an independent community port maintained by DeusSixik.
