@@ -1,0 +1,54 @@
+id = "openidea.material-theme"
+name = "Material Theme for OpenIDEA"
+version = "0.1.0"
+description = "Material color themes and editor schemes ported for OpenIDEA. Original theme by Elior Mallowigi Boukhobza."
+authors = ["Sixik"]
+homepage = "https://github.com/DeusSixik/openidea-material-theme"
+license = "MIT"
+categories = ["themes"]
+change-notes = "0.1.0 — initial OpenIDEA theme and editor-scheme port."
+engines.openidea = "^1.0"
+
+[[contributes.themes]]
+path = "themes/material-oceanic.theme.json"
+editor-scheme = "themes/material-oceanic.scheme.json"
+
+[[contributes.themes]]
+path = "themes/material-darker.theme.json"
+editor-scheme = "themes/material-darker.scheme.json"
+
+[[contributes.themes]]
+path = "themes/material-lighter.theme.json"
+editor-scheme = "themes/material-lighter.scheme.json"
+
+[[contributes.themes]]
+path = "themes/material-palenight.theme.json"
+editor-scheme = "themes/material-palenight.scheme.json"
+
+[[contributes.themes]]
+path = "themes/material-deep-ocean.theme.json"
+editor-scheme = "themes/material-deep-ocean.scheme.json"
+
+[[contributes.themes]]
+path = "themes/material-forest.theme.json"
+editor-scheme = "themes/material-forest.scheme.json"
+
+[[contributes.themes]]
+path = "themes/material-sky-blue.theme.json"
+editor-scheme = "themes/material-sky-blue.scheme.json"
+
+[[contributes.themes]]
+path = "themes/material-sandy-beach.theme.json"
+editor-scheme = "themes/material-sandy-beach.scheme.json"
+
+[[contributes.themes]]
+path = "themes/material-volcano.theme.json"
+editor-scheme = "themes/material-volcano.scheme.json"
+
+[[contributes.themes]]
+path = "themes/material-space.theme.json"
+editor-scheme = "themes/material-space.scheme.json"
+
+[[contributes.themes]]
+path = "themes/night-owl.theme.json"
+editor-scheme = "themes/night-owl.scheme.json"
